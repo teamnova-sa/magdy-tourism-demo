@@ -721,14 +721,14 @@
         <div class="foot-links">
           <strong data-i18n="footContact">تواصل معانا</strong>
           <a href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D9%85%D8%AC%D8%AF%D9%8A%20%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%B1%D8%AD%D9%84%D8%A7%D8%AA%D9%83%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9." id="footWa" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="#top">Hurghada, Red Sea, Egypt</a>
+          <a href="#top" data-i18n="contactLoc">Hurghada, Red Sea, Egypt</a>
         </div>
       </div>
       <div class="foot-bottom">
         <span data-i18n="footCopy">© 2026 مجدي للسياحة / Magdy Tourism</span>
         <span class="demo-note">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.01"></path></svg>
-          <span data-i18n="demoNote">موقع تجريبي — شركة وهمية</span><span>· Demo site, fictional company</span>
+          <span data-i18n="demoNote">موقع تجريبي — شركة وهمية</span>
         </span>
       </div>
     </footer>
@@ -1353,7 +1353,7 @@ var I18N = {
     footTag: "رحلات بحرية وصحراوية من الغردقة — البحر الأحمر كما لم تعرفه.",
     footExplore: "استكشف",
     footContact: "تواصل معانا",
-    footCopy: "© 2026 مجدي للسياحة / Magdy Tourism",
+    footCopy: "© 2026 مجدي للسياحة",
     demoNote: "موقع تجريبي — شركة وهمية",
     from: "يبدأ من",
     pp: "للفرد",
@@ -1439,8 +1439,8 @@ var I18N = {
     footTag: "Sea and desert trips from Hurghada — the Red Sea, unhurried.",
     footExplore: "Explore",
     footContact: "Get in touch",
-    footCopy: "© 2026 مجدي للسياحة / Magdy Tourism",
-    demoNote: "موقع تجريبي — شركة وهمية",
+    footCopy: "© 2026 Magdy Tourism",
+    demoNote: "Demo site, fictional company",
     from: "From",
     pp: "per person",
     bookTrip: "Book this trip",
@@ -1685,6 +1685,7 @@ setTimeout(function () {
 }, 1500);
 function renderAll() {
   applyStatic();
+  document.querySelectorAll("img[data-img=\"0\"]").forEach(function (im) { im.alt = lang === "ar" ? "مجدي للسياحة" : "Magdy Tourism"; });
   renderFilters();
   renderTrips();
   applyFilter();
@@ -1702,7 +1703,7 @@ document.getElementById("langToggle").addEventListener("click", function () {
   lang = lang === "ar" ? "en" : "ar";
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-  document.title = lang === "ar" ? "مجدي للسياحة | Magdy Tourism — Demo Site" : "Magdy Tourism | مجدي للسياحة — Demo Site";
+  document.title = lang === "ar" ? "مجدي للسياحة | Magdy Tourism — Demo Site" : "Magdy Tourism — Demo Site";
   renderAll();
 });
 document.getElementById("bookForm").addEventListener("submit", function (e) {
