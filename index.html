@@ -552,7 +552,7 @@
         </nav>
         <div class="header-actions">
           <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">EN</button>
-          <a class="btn btn-gold btn-book" id="bookBtn" href="#booking" data-i18n="book">احجز دلوقتي</a>
+          <a class="btn btn-gold btn-book" id="bookBtn" href="#trips" data-i18n="book">احجز دلوقتي</a>
         </div>
       </div>
     </header>
@@ -683,41 +683,6 @@
           <h2 data-i18n="faqTitle">أسئلة شائعة</h2>
         </div>
         <div class="faq-list" id="faqList"><details class="faq reveal in" style="--d:0ms"><summary>هل الاستلام من الفندق مشمول في السعر؟<span class="pm" aria-hidden="true">+</span></summary><p>أيوه، الاستلام والتوصيل من أي فندق داخل الغردقة مشمول في أغلب رحلاتنا. للفنادق في الجونة وسهل حشيش ومكادي فيه رسوم انتقال بسيطة بنأكدها لك عند الحجز.</p></details><details class="faq reveal in" style="--d:80ms"><summary>ما هي سياسة الإلغاء؟<span class="pm" aria-hidden="true">+</span></summary><p>إلغاء مجاني حتى 24 ساعة قبل موعد الرحلة. ولو الرحلة اتلغت بسبب الطقس بنرتب معاك يوم بديل.</p></details><details class="faq reveal in" style="--d:160ms"><summary>أنا مش بعرف أعوم — هل أقدر أشارك؟<span class="pm" aria-hidden="true">+</span></summary><p>طبعًا. كل رحلاتنا البحرية فيها سترات نجاة ومرشدون في الماء معاك خطوة بخطوة، ودورة الغوص للمبتدئين مصممة أصلًا للي عمرهم ما نزلوا تحت الماء.</p></details><details class="faq reveal in" style="--d:240ms"><summary>إزاي أقدر أدفع؟<span class="pm" aria-hidden="true">+</span></summary><p>الدفع نقدًا يوم الرحلة أو بالبطاقة، والتفاصيل بنأكدها معاك على واتساب.</p></details><details class="faq reveal in" style="--d:320ms"><summary>هل الرحلات مناسبة للأطفال؟<span class="pm" aria-hidden="true">+</span></summary><p>أغلب رحلاتنا مناسبة للعائلات، وبنأكد معاك الأعمار المناسبة لكل رحلة عند الحجز.</p></details></div>
-      </div>
-    </section>
-
-    <!-- ================= Booking form ================= -->
-    <section class="booking-sec" id="booking">
-      <div class="wrap">
-        <div class="section-head reveal in">
-          <span class="kicker" data-i18n="bookKicker">احجز رحلتك</span>
-          <h2 data-i18n="bookTitle">نموذج الحجز</h2>
-          <p data-i18n="bookSub">املأ البيانات، وهنفتح لك واتساب برسالة جاهزة فيها طلبك.</p>
-        </div>
-        <form class="book-form reveal in" id="bookForm">
-          <div class="form-grid">
-            <label class="field">
-              <span data-i18n="fName">الاسم</span>
-              <input id="bfName" type="text" required="" autocomplete="name" placeholder="اسمك بالكامل">
-            </label>
-            <label class="field">
-              <span data-i18n="fPhone">رقم الموبايل</span>
-              <input id="bfPhone" type="tel" required="" autocomplete="tel" placeholder="01xxxxxxxxx">
-            </label>
-            <label class="field field-wide">
-              <span data-i18n="fService">الخدمة</span>
-              <select id="bfService"><option>حجز طيران</option><option>حجز فنادق</option><option>رحلات بحرية وغوص</option><option>مواصلات وانتقالات من وإلى المطار</option><option>رحلة من رحلاتنا</option><option>أخرى</option></select>
-            </label>
-            <label class="field field-wide">
-              <span data-i18n="fDetails">تفاصيل إضافية</span>
-              <textarea id="bfDetails" rows="4" placeholder="عدد الأفراد، التاريخ، وأي تفاصيل تانية تحب تضيفها"></textarea>
-            </label>
-          </div>
-          <button type="submit" class="btn btn-orange form-submit">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2m0 1.8c2.16 0 4.19.84 5.72 2.37a8.03 8.03 0 0 1 2.36 5.74c0 4.46-3.63 8.1-8.09 8.1-1.5 0-2.98-.41-4.26-1.19l-.3-.18-3.12.82.83-3.04-.2-.31a8.05 8.05 0 0 1-1.23-4.29c0-4.46 3.63-8.09 8.1-8.09m-3.4 4.28c-.16 0-.42.06-.64.28-.22.22-.86.86-.86 2.09 0 1.22.89 2.4 1.01 2.56.13.17 1.73 2.78 4.32 3.8 2.16.85 2.6.68 3.07.57.47-.11 1.53-.63 1.74-1.23.22-.6.22-1.12.15-1.23-.06-.11-.22-.17-.47-.3-.25-.13-1.53-.76-1.77-.85-.23-.08-.41-.03-.56.23-.16.26-.6 1.5-.81 1.69-.21.2-.42.22-.67.07-.26-.15-1.08-.4-2.06-1.27-.76-.68-1.27-1.51-1.42-1.77-.15-.25-.02-.39.11-.51.11-.12.26-.29.39-.43.13-.15.17-.26.26-.43.08-.17.04-.32-.02-.45-.07-.13-.59-1.42-.8-1.94-.2-.49-.42-.42-.57-.43"></path></svg>
-            <span data-i18n="fSubmit">ابعت الطلب على واتساب</span>
-          </button>
-        </form>
       </div>
     </section>
 
@@ -1749,7 +1714,6 @@ function renderAll() {
   applyFilter();
   renderServices();
   renderDests();
-  renderForm();
   renderWhy();
   renderReviews();
   renderGallery();
@@ -1763,18 +1727,6 @@ document.getElementById("langToggle").addEventListener("click", function () {
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   document.title = lang === "ar" ? "مجدي للسياحة | Magdy Tourism — Demo Site" : "Magdy Tourism — Demo Site";
   renderAll();
-});
-document.getElementById("bookForm").addEventListener("submit", function (e) {
-  e.preventDefault();
-  var t = I18N[lang];
-  var name = document.getElementById("bfName").value.trim();
-  var phone = document.getElementById("bfPhone").value.trim();
-  var sel = document.getElementById("bfService");
-  var service = sel.options[sel.selectedIndex] ? sel.options[sel.selectedIndex].text : "";
-  var details = document.getElementById("bfDetails").value.trim();
-  var lines = [t.formMsgTitle, t.fName + ": " + name, t.fPhone + ": " + phone, t.fService + ": " + service];
-  if (details) lines.push(t.fDetails + ": " + details);
-  window.open(waLink(lines.join("\n")), "_blank");
 });
 renderAll();</script>
 
@@ -1822,4 +1774,4 @@ document.getElementById("featured").addEventListener("keydown",function(e){if(e.
 window.addEventListener("resize",place);
 document.getElementById("langToggle").addEventListener("click",function(){setTimeout(build,0)});
 build();
-})();</script></body></html>
+})();</script><script>(function(){var b=document.getElementById("bookBtn");function f(){b.href=waLink(I18N[window.lang||"ar"].waGeneric);b.target="_blank";b.rel="noopener"}f();document.getElementById("langToggle").addEventListener("click",function(){setTimeout(f,0)})})();</script></body></html>
